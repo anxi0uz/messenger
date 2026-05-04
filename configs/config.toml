@@ -1,0 +1,26 @@
+[app]
+logLevel = 0
+
+[server]
+host = "0.0.0.0"
+port = 8080
+readTimeout = "10s"
+writeTimeout = "30s"
+idleTimeout = "60s"
+
+[jwt]
+issuer = "messenger-server"
+audience = "messenger-client"
+
+[database]
+host = "postgres"
+port = 5432
+name = "messenger"
+sslmode = "disable"
+
+[redis]
+addr = "redis:6379"
+db = 0
+
+[prometheus]
+port = 2112
